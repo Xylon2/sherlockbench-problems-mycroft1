@@ -20,4 +20,4 @@ clj -X:test
 ```
 
 ## Version
-This is Mycroft1v1
+This is Mycroft1v2

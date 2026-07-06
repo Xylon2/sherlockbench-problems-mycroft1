@@ -55,8 +55,8 @@
                  (if (> a b) 0 1)))
     :verifications [[19 4]
                     [10 32]
-                    [13 9]
-                    [16 29]]
+                    [18 4]
+                    [12 12]]
     :output-type "integer"
     :test-limit 30
     :tags #{::all ::logic}}
